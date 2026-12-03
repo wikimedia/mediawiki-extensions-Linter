@@ -110,6 +110,7 @@
 	"linter-pager-multi-colon-escape-details": "Многократное экранирование двоеточием",
 	"linter-pager-multiline-html-table-in-list-details": "Многострочная таблица HTML5 внутри списка",
 	"linter-pager-multiple-unclosed-formatting-tags-details": "Несколько незакрытых тегов форматирования на странице",
+	"linter-pager-night-mode-unaware-background-color-details": "Цвет фона, указанный внутристрочно, требует цвета текста",
 	"linter-pager-obsolete-tag-details": "Устаревший HTML-тег",
 	"linter-pager-pwrap-bug-workaround-details": "Решение ошибки обёртки абзаца",
 	"linter-pager-self-closed-tag-details": "Самозакрывающийся тег",
