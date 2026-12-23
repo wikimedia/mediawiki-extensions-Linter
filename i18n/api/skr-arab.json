@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+linterrors-summary": "لنٹ غلطیاں دی فہرست گھنو",
+	"apihelp-query+linterrors-param-categories": "لنٹ غلطیاں دے زمرے",
+	"apihelp-query+linterrors-param-invisible-categories": "لنٹ غلطیاں دے غیر مرئی زمرے",
+	"apihelp-query+linterrors-param-limit": "پچھݨ آلے نتائج دی تعداد",
+	"apihelp-query+linterrors-param-from": "او لنٹ آئی ڈی جتھوں پچھݨ شروع کرݨا ہے",
+	"apihelp-query+linterrors-param-namespace": "صرف مقررہ ناں دی جاہواں توں لنٹ غلطیاں شامل کرو",
+	"apihelp-query+linterrors-param-pageid": "صرف مقررہ صفحہ آئی ڈیاں توں لنٹ غلطیاں شامل کرو",
+	"apihelp-query+linterrors-param-title": "صرف مقررہ صفحہ عنوان توں لنٹ غلطیاں شامل کرو",
+	"apihelp-query+linterrors-example-1": "obsolete-tag زمرے دیاں ساریاں لنٹ غلطیاں گھنو",
+	"apihelp-query+linterstats-summary": "ہر زمرے وچ لنٹ غلطیاں دی تعداد گھنو",
+	"apihelp-query+linterstats-example-1": "ہر زمرے وچ لنٹ غلطیاں دی تعداد گھنو"
+}
