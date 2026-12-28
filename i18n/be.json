@@ -11,9 +11,18 @@
 	"linter-category-bogus-image-options": "Няслушныя парамэтры файлу",
 	"linter-category-bogus-image-options-desc": "Гэтыя старонкі ўтрымліваюць файлы з няслушнымі параметрамі.",
 	"linter-category-large-tables": "Вялікія табліцы, якія цяжка праглядаць на мабільным тэлефоне",
+	"linter-category-night-mode-unaware-background-color": "Пазначаны ўручную ў стылях колер фону прысутнічае без адпаведнага колеру тэксту",
 	"linter-category-missing-end-tag": "Бракуе завяршальнага тэга",
+	"linter-category-missing-image-alt-text": "Адсутны альтэрнатыўны тэкст выявы",
+	"linter-category-missing-image-alt-text-desc": "На гэтых старонках ёсць выявы без даступнага альтэрнатыўнага тэксту.",
+	"linter-category-multi-colon-escape": "Шматразовае экраніраванне двухкроп’ем",
 	"linter-category-wikilink-in-extlink": "Спасылкі ў спасылках",
 	"linter-page-edit": "правіць",
 	"linter-page-history": "гісторыя",
-	"linter-pager-title-header": "Назва старонкі"
+	"linter-pager-category-header": "Катэгорыя",
+	"linter-pager-details-header": "Дадатковая інфармацыя",
+	"linter-pager-template-header": "Праз шаблон?",
+	"linter-pager-title-header": "Назва старонкі",
+	"pageinfo-linter": "Памылкі статычнага аналізатара",
+	"pageinfo-linter-moreinfo": "Праглядзець падрабязную інфармацыю пра памылкі разметкі."
 }
